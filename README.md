@@ -70,8 +70,10 @@ Yes. Keep the staking coins in the wallet and send a separate 15,000 ZNZ collate
 ### Windows
 Quick install (CMD):
 
+Run this in Command Prompt. The file downloads to your Downloads folder, so the folder you start in does not matter.
+
 ```cmd
-curl -fLo setup.exe https://github.com/ZENZO-coin/ZENZO-Core-Wallet/releases/latest/download/zenzo-core-wallet-v2.1.1-windows.exe && setup.exe
+curl -fLo "%USERPROFILE%\Downloads\setup.exe" https://github.com/ZENZO-coin/ZENZO-Core-Wallet/releases/latest/download/zenzo-core-wallet-v2.1.1-windows.exe && start "" "%USERPROFILE%\Downloads\setup.exe"
 ```
 
 Manual install:
@@ -83,7 +85,7 @@ Manual install:
 Check the download: run the command below and compare the result with `535dfe6d2ad4d2aab34df876023cf4dccd9636f97f72261a3a5bd98691a18eeb`.
 
 ```cmd
-certutil -hashfile setup.exe SHA256
+certutil -hashfile "%USERPROFILE%\Downloads\setup.exe" SHA256
 ```
 
 ### macOS
