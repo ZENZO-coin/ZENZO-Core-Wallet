@@ -65,7 +65,7 @@ No. A 64-bit Windows, macOS or Linux system with a steady internet connection ru
 ### Can I stake and run a masternode from the same wallet?
 Yes. Keep the staking coins in the wallet and send a separate 15,000 ZNZ collateral to its own address for the masternode.
 
-## How to install ZENZO
+## How to install ZENZO?
 
 ### Windows
 Quick install (CMD):
